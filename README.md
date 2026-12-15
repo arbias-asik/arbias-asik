@@ -41,13 +41,20 @@
 
 ### ⚙️ Backend
 
-<table align="center"><tr>
+<table align="center">
+<tr>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" /><br /><b>Node.js</b></td>
+<td align="center" width="110"><img src="https://api.iconify.design/devicon/express.svg" width="48" height="48" alt="Express" /><br /><b>Express</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" /><br /><b>Python</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" /><br /><b>PostgreSQL</b></td>
+</tr>
+<tr>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB" /><br /><b>MongoDB</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" width="48" height="48" alt="GraphQL" /><br /><b>GraphQL</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="48" height="48" alt="Redis" /><br /><b>Redis</b></td>
-</tr></table>
+<td align="center" width="110"><img src="https://api.iconify.design/devicon/firebase.svg" width="48" height="48" alt="Firebase" /><br /><b>Firebase</b></td>
+</tr>
+</table>
 
 ### ☁️ DevOps
 
