@@ -18,6 +18,17 @@
 
 ## < Technical Skills />
 
+### 💻 Programming Languages
+
+<table align="center"><tr>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" /><br /><b>JavaScript</b></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" /><br /><b>TypeScript</b></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" /><br /><b>Python</b></td>
+<td align="center" width="110"><img src="https://api.iconify.design/vscode-icons/file-type-sql.svg" width="48" height="48" alt="SQL" /><br /><b>SQL</b></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" height="48" alt="HTML" /><br /><b>HTML</b></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" height="48" alt="CSS" /><br /><b>CSS</b></td>
+</tr></table>
+
 ### 🎨 Frontend
 
 <table align="center"><tr>
