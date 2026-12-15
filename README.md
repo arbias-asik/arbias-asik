@@ -25,7 +25,7 @@
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" /><br /><b>TypeScript</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js" /><br /><b>Next.js</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS" /><br /><b>Tailwind CSS</b></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/framermotion/framermotion-plain.svg" width="48" height="48" alt="Framer Motion" /><br /><b>Framer Motion</b></td>
+<td align="center" width="110"><img src="https://api.iconify.design/devicon/framermotion.svg" width="48" height="48" alt="Framer Motion" /><br /><b>Framer Motion</b></td>
 </tr></table>
 
 ### ⚙️ Backend
