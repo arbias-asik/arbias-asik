@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Arbias%20Asik&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Love%20to%20write%20code&descAlignY=58&descSize=22" width="100%" alt="Arbias Asik" />
 
 <a href="https://github.com/arbias-asik">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Love+to+write+code+%E2%9C%8D%EF%B8%8F;Like+to+share+my+knowledge+%F0%9F%8E%A4;Currently+learning+JavaScript+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Love+to+write+code+%E2%9C%8D%EF%B8%8F;Like+to+share+my+knowledge+%F0%9F%8E%A4;JavaScript+learning+finished+%E2%9C%85" alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=arbias-asik&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="Profile views" />
@@ -26,7 +26,7 @@ Skills: JS / HTML / CSS
 
 </div>
 
-- 🌱 I’m currently learning JavaScript
+- ✅ JavaScript learning finished
 
 <div align="center">
 
