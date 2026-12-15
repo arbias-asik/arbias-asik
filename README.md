@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Arbias%20Asik&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Love%20to%20write%20code&descAlignY=58&descSize=22" width="100%" alt="Arbias Asik" />
 
 <a href="https://github.com/arbias-asik">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Love+to+write+code+%E2%9C%8D%EF%B8%8F;Like+to+share+my+knowledge+%F0%9F%8E%A4;JavaScript+learning+finished+%E2%9C%85" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Love+to+write+code+%E2%9C%8D%EF%B8%8F;Like+to+share+my+knowledge+%F0%9F%8E%A4" alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=arbias-asik&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="Profile views" />
@@ -25,7 +25,7 @@
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" /><br /><b>TypeScript</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js" /><br /><b>Next.js</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS" /><br /><b>Tailwind CSS</b></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/framermotion/framermotion-original.svg" width="48" height="48" alt="Framer Motion" /><br /><b>Framer Motion</b></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/framermotion/framermotion-plain.svg" width="48" height="48" alt="Framer Motion" /><br /><b>Framer Motion</b></td>
 </tr></table>
 
 ### ⚙️ Backend
@@ -42,7 +42,7 @@
 
 <table align="center"><tr>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" /><br /><b>Docker</b></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="48" height="48" alt="AWS" /><br /><b>AWS</b></td>
+<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" alt="AWS" /><br /><b>AWS</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="48" height="48" alt="CI/CD" /><br /><b>CI/CD</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" width="48" height="48" alt="Terraform" /><br /><b>Terraform</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" /><br /><b>Linux</b></td>
@@ -57,8 +57,6 @@
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" /><br /><b>VS Code</b></td>
 <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="48" height="48" alt="Postman" /><br /><b>Postman</b></td>
 </tr></table>
-
-- ✅ JavaScript learning finished
 
 <div align="center">
 
